@@ -1,0 +1,7 @@
+google-cloud-aiplatform[reasoningengine,langchain]
+pandas
+chromadb
+streamlit
+cloudpickle
+langchain
+langchain-google-vertexai

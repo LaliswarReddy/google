@@ -1,0 +1,5 @@
+cl_id,description,decision,reason
+101,Fixing P0 bug in payment gateway,Mandatory,Critical Bug Fix
+102,Fixing typo in documentation,NA,Documentation only
+103,Refactoring payment logic for readability,NA,Refactoring no logic change
+104,Security patch for login,Mandatory,Security Risk
